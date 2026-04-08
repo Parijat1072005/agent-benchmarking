@@ -1,5 +1,5 @@
 # Agent Benchmarking Report
-> Generated: 2026-04-08 15:55  |  Dataset: SQuAD v1.1 validation  |  Queries: 1000
+> Generated: 2026-04-08 19:24  |  Dataset: SQuAD v1.1 validation  |  Queries: 10
 
 ---
 
@@ -8,7 +8,7 @@
 | Parameter | Value |
 |-----------|-------|
 | Dataset | SQuAD v1.1 validation split |
-| Queries | 1000 |
+| Queries | 10 |
 | Generation Model | `llama-3.1-8b-instant` (via Groq) |
 | Judge Model | `llama-3.3-70b-versatile` (via Groq) |
 | Embedding Model | `all-MiniLM-L6-v2` (local) |
@@ -40,10 +40,10 @@
 
 | Metric | SimpleRAG | AgenticRAG |
 |--------|--------|--------|
-| Correctness (0-3) ↑ | **2.2900** | 1.1600 |
-| Completeness (0-3) ↑ | **2.2400** | 1.5950 |
-| Reasoning (0-3) ↑ | **2.0600** | 1.0450 |
-| Overall Score (0-1) ↑ | **0.7322** | 0.4222 |
+| Correctness (0-3) ↑ | **0.0000** | **0.0000** |
+| Completeness (0-3) ↑ | **0.0000** | **0.0000** |
+| Reasoning (0-3) ↑ | **0.0000** | **0.0000** |
+| Overall Score (0-1) ↑ | **0.0000** | **0.0000** |
 
 ---
 
@@ -103,8 +103,6 @@
 ![distribution_rouge_l](evaluation\charts\distribution_rouge_l.png)
 
 ![latency_distribution](evaluation\charts\latency_distribution.png)
-
-![judge_radar](evaluation\charts\judge_radar.png)
 
 ![iterations_histogram](evaluation\charts\iterations_histogram.png)
 

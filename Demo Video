@@ -1,0 +1,9 @@
+https://www.loom.com/share/af478531a75546998a421bde8d756096
+
+Contents:
+- Project structure walkthrough
+- Live pipeline run (10 queries)
+- Results table comparison (SimpleRAG vs AgenticRAG)
+- Benchmark report preview
+- Charts: metric_comparison, judge_radar
+- Key finding: SimpleRAG outperforms AgenticRAG on extractive QA (SQuAD)
